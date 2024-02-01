@@ -1,7 +1,5 @@
 ---
 
-## Footer
-
 Thank you for visiting the SwiftUI-library wiki!
 
 - [Back to Top](#welcome-to-the-swiftui-library-wiki)
